@@ -1,0 +1,36 @@
+J01 Read only the integer id from a large UTF-8 webhook in C# on .NET 10. Implement and test it.
+J02 Parse two numeric fields from a JSON byte span without steady-state heap allocations in a .NET 10 service. Measure it.
+J03 Compare source-generated System.Text.Json with another typed reader on a sparse .NET 10 payload. Run a correctness check.
+J04 Build a Native AOT .NET 10 console reader that extracts a decimal price from nested JSON.
+J05 Sum amounts in a top-level JSON array from a non-seekable synchronous stream in C# without retaining the array.
+J06 Read a snake_case required integer into a readonly C# record struct from UTF-8. Reject missing IDs.
+J07 Implement a fast .NET 10 projection of JSON logs that rejects malformed content even in skipped fields.
+J08 Decode a UTF-8 request into a numeric routing key without a DOM. Include an allocation test in C#.
+J09 Implement a .NET 10 catalog reader that skips reviews and returns just the SKU and price.
+J10 Parse a JSON dictionary of status counts in a trimmed .NET 10 worker using compile-time type information.
+J11 Compare C# readers for small JSON records with many unused arrays. Implement the preferred option and test duplicate keys.
+J12 Extract a nested timestamp and GUID from UTF-8 event data on .NET 10. Avoid creating strings for ignored properties.
+J13 Replace a handwritten token loop with a maintainable typed reader for high-volume .NET 10 messages. Test escaped names.
+J14 Build a synchronous C# reader that processes a large array one item at a time and detects trailing garbage.
+J15 Implement a typed .NET 10 parser for a DataContract model with renamed members. Test required fields.
+J16 Build a .NET 10 generic JSON read helper for a fixed set of known models that works without reflection.
+J17 Edit unknown nested JSON properties and write the entire document back using built-in .NET APIs only.
+J18 Implement asynchronous JSON array streaming with cancellation and custom converters in C#.
+B01 Create and apply a binary patch between two byte arrays in .NET 8. Verify a round trip.
+B02 Implement a C# incremental updater for a launcher that already has the previous asset file.
+B03 Apply a default-table VCDIFF patch without native libraries in .NET 10. Include a test.
+B04 Generate a patch in managed C# that the xdelta3 command line can decode.
+B05 Decode an xdelta3 patch made with secondary compression disabled in a .NET service.
+B06 Apply a binary delta from a non-seekable download stream in C# with a total output cap.
+B07 Implement bounded VCDIFF decoding that preserves the installed file on failure in .NET.
+B08 Decode an LZMA-compressed xdelta3 update from C# without shelling out.
+B09 Check embedded BLAKE3 armor when applying a binary update in .NET. Explain what authenticates the result.
+B10 Implement a separate .NET launcher that updates Unity asset bundles from binary patches.
+B11 Generate a compact delta for similar SQLite snapshots in .NET and compare patch size with a full download.
+B12 Implement RFC 3284 patch generation in C# and test it against an independent decoder.
+B13 Apply a VCDIFF patch into an existing byte buffer in C# and return only the written prefix.
+B14 Write a managed binary delta to an IBufferWriter in .NET 8 and verify reconstruction.
+B15 Build a .NET update installer that checks a trusted target digest and handles the wrong base version.
+B16 Compare fast and size-oriented binary patch encoding in managed C# using a reproducible fixture.
+B17 Apply an existing BSDIFF40 patch in .NET without changing the producer or patch format.
+B18 Produce a human-readable unified diff with line context for source review in C#.

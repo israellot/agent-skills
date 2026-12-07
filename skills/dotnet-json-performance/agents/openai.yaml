@@ -1,0 +1,4 @@
+interface:
+  display_name: ".NET JSON performance"
+  short_description: "Measure allocations and optimize C# JSON reads"
+  default_prompt: "Use $dotnet-json-performance to evaluate a faster reader for my JSON workload."

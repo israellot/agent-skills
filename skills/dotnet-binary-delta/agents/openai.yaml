@@ -1,0 +1,4 @@
+interface:
+  display_name: ".NET binary delta"
+  short_description: "Create and verify incremental binary updates in C#"
+  default_prompt: "Use $dotnet-binary-delta to implement and test a binary file update."
